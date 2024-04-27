@@ -1,7 +1,7 @@
 # NitroEdit: DS specifications
 
-- [File formats](file-formats/index)
+- File formats
 
-  - [Common](file-formats/common)
+  - [Common](file-format-common)
 
-  - [BMG](file-formats/bmg)
+  - [BMG](file-format-bmg)
