@@ -1,6 +1,6 @@
 # NitroEdit: DS specifications
 
-- File formats
+- **File formats**
 
   - [Common](file-format-common)
 
