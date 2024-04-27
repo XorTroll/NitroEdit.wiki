@@ -1,16 +1,13 @@
-# BMG format
-
 BMG (likely standing for "binary message"/"basic message") is a format used by several DS games (although only in first-party Nintendo games?).
 
 > Note: the format is also used in Wii games (and apparently GameCube as well), here only the format found in DS games is described. Check [here](https://wiki.tockdom.com/wiki/BMG_(File_Format)) for more Wii-related details of the format.
 
-- [BMG format](#bmg-format)
-  - [`INF1` section](#inf1-section)
-    - [Message entry](#message-entry)
-  - [`DAT1` section](#dat1-section)
-    - [Message data](#message-data)
-    - [Escape sequences](#escape-sequences)
-  - [`MID1` section](#mid1-section)
+- [`INF1` section](#inf1-section)
+  - [Message entry](#message-entry)
+- [`DAT1` section](#dat1-section)
+  - [Message data](#message-data)
+  - [Escape sequences](#escape-sequences)
+- [`MID1` section](#mid1-section)
 
 BMGs start like usual DS formats, containing a slightly different [common header](common.md):
 
