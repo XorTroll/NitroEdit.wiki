@@ -2,6 +2,6 @@
 
 - **File formats**
 
-  - [Common](file-format-common)
+  - [Common](FileFormat-Common)
 
-  - [BMG](file-format-bmg)
+  - [BMG](FileFormat-BMG)
