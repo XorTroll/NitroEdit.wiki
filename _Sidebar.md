@@ -1,7 +1,13 @@
-# NitroEdit: DS specifications
+# NitroEdit wiki
 
-- **File formats**
+- **DS specifications**
 
-  - [Common](Common_file_format)
+  - **File formats**
 
-  - [BMG](FileFormat_BMG)
+    - [Common](<Common file format>)
+
+    - [BMG](<BMG file format>)
+
+- **NitroEdit**
+
+  - [Custom BMG XML format](<BMG XML format>)
